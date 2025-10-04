@@ -1,0 +1,37 @@
+body{
+    background : linear-gradient( #fbfffc, #74a19a);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+}
+
+.container-card{
+background-color: rgb(200, 247, 247);
+padding: 40px;
+border-radius: 20px;
+box-shadow: 150px;
+width: 300px;
+
+}
+
+input {
+    width : 250px;
+    display: block;
+    margin: auto;
+    border-radius: 30px;
+    height: 25px;
+    padding: 10px;
+    
+}
+
+button {
+    border-radius: 20px;
+   
+    margin: 20px;
+    width: 80px;
+    height : 35px;
+}
